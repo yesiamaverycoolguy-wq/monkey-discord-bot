@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "name": "Japanese Macaque",
+    "scientificName": "Macaca fuscata",
+    "region": "Japan",
+    "fact": "Also known as the snow monkey, it famously relaxes in natural volcanic hot springs during winter.",
+    "wikiTitle": "Japanese_macaque"
+  },
+  {
+    "id": 2,
+    "name": "Golden Lion Tamarin",
+    "scientificName": "Leontopithecus rosalia",
+    "region": "Atlantic Forest, Brazil",
+    "fact": "Named for its bright reddish-orange mane, it sleeps in tree hollows to avoid nighttime predators.",
+    "wikiTitle": "Golden_lion_tamarin"
+  },
+  {
+    "id": 3,
+    "name": "Proboscis Monkey",
+    "scientificName": "Nasalis larvatus",
+    "region": "Borneo",
+    "fact": "Males grow a large fleshy nose that amplifies their mating calls; they are also excellent swimmers with partially webbed feet.",
+    "wikiTitle": "Proboscis_monkey"
+  },
+  {
+    "id": 4,
+    "name": "Mandrill",
+    "scientificName": "Mandrillus sphinx",
+    "region": "Central Africa",
+    "fact": "The largest monkey in the world, easily recognized by its vibrant blue and red facial ridges.",
+    "wikiTitle": "Mandrill"
+  },
+  {
+    "id": 5,
+    "name": "Pygmy Marmoset",
+    "scientificName": "Cebuella pygmaea",
+    "region": "Western Amazon Basin",
+    "fact": "One of the smallest primates on Earth, small enough to fit in a human hand and able to rotate its head 180 degrees.",
+    "wikiTitle": "Pygmy_marmoset"
+  },
+  {
+    "id": 6,
+    "name": "White-headed Capuchin",
+    "scientificName": "Cebus capucinus",
+    "region": "Central and South America",
+    "fact": "Highly intelligent tool users that rub crushed plants and millipedes on their fur as natural insect repellent.",
+    "wikiTitle": "Colombian_white-faced_capuchin"
+  },
+  {
+    "id": 7,
+    "name": "Golden Snub-nosed Monkey",
+    "scientificName": "Rhinopithecus roxellana",
+    "region": "Central China",
+    "fact": "Lives in snowy mountain forests at high elevations and has a distinctive blue face and upturned nose.",
+    "wikiTitle": "Golden_snub-nosed_monkey"
+  },
+  {
+    "id": 8,
+    "name": "Emperor Tamarin",
+    "scientificName": "Saguinus imperator",
+    "region": "Southwest Amazon Basin",
+    "fact": "Sports a long, flowing white mustache said to resemble that of German Emperor Wilhelm II.",
+    "wikiTitle": "Emperor_tamarin"
+  },
+  {
+    "id": 9,
+    "name": "Bald Uakari",
+    "scientificName": "Cacajao calvus",
+    "region": "Amazon Rainforest",
+    "fact": "Its bright scarlet face is a sign of good health; pale faces can indicate illness such as malaria.",
+    "wikiTitle": "Bald_uakari"
+  },
+  {
+    "id": 10,
+    "name": "Mantled Howler Monkey",
+    "scientificName": "Alouatta palliata",
+    "region": "Central and South America",
+    "fact": "Its booming morning howl can be heard up to 5 kilometers away thanks to an enlarged hyoid bone.",
+    "wikiTitle": "Mantled_howler"
+  },
+  {
+    "id": 11,
+    "name": "Common Squirrel Monkey",
+    "scientificName": "Saimiri sciureus",
+    "region": "Tropical South America",
+    "fact": "Has one of the largest brain-to-body mass ratios of any primate and travels in troops of up to 100.",
+    "wikiTitle": "Common_squirrel_monkey"
+  },
+  {
+    "id": 12,
+    "name": "Vervet Monkey",
+    "scientificName": "Chlorocebus pygerythrus",
+    "region": "Southern and Eastern Africa",
+    "fact": "Uses distinct alarm calls for leopards, eagles, and snakes so troop members know which way to flee.",
+    "wikiTitle": "Vervet_monkey"
+  },
+  {
+    "id": 13,
+    "name": "Gelada",
+    "scientificName": "Theropithecus gelada",
+    "region": "Ethiopian Highlands",
+    "fact": "Known as the bleeding-heart monkey for the bright red patch on its chest; it is the only primarily grass-eating primate.",
+    "wikiTitle": "Gelada"
+  },
+  {
+    "id": 14,
+    "name": "Rhesus Macaque",
+    "scientificName": "Macaca mulatta",
+    "region": "South, Central, and Southeast Asia",
+    "fact": "Thrives in everything from snowy mountains to bustling cities and lent its name to the Rh blood factor.",
+    "wikiTitle": "Rhesus_macaque"
+  },
+  {
+    "id": 15,
+    "name": "Olive Baboon",
+    "scientificName": "Papio anubis",
+    "region": "Sub-Saharan Africa",
+    "fact": "Named for its greenish-gray coat, it lives in complex social troops that can exceed 150 individuals.",
+    "wikiTitle": "Olive_baboon"
+  },
+  {
+    "id": 16,
+    "name": "Hamadryas Baboon",
+    "scientificName": "Papio hamadryas",
+    "region": "Horn of Africa and Arabian Peninsula",
+    "fact": "Revered in ancient Egypt as a sacred companion to Thoth, the god of wisdom and writing.",
+    "wikiTitle": "Hamadryas_baboon"
+  },
+  {
+    "id": 17,
+    "name": "Chacma Baboon",
+    "scientificName": "Papio ursinus",
+    "region": "Southern Africa",
+    "fact": "One of the largest and heaviest baboons, capable of foraging along rocky coastal shorelines.",
+    "wikiTitle": "Chacma_baboon"
+  },
+  {
+    "id": 18,
+    "name": "Yellow Baboon",
+    "scientificName": "Papio cynocephalus",
+    "region": "Eastern Africa",
+    "fact": "Slender with long limbs and a yellowish-brown coat, well adapted to open savannas and woodlands.",
+    "wikiTitle": "Yellow_baboon"
+  },
+  {
+    "id": 19,
+    "name": "Guinea Baboon",
+    "scientificName": "Papio papio",
+    "region": "West Africa",
+    "fact": "The smallest baboon species, known for its reddish-brown fur and tolerant, multi-level social groups.",
+    "wikiTitle": "Guinea_baboon"
+  },
+  {
+    "id": 20,
+    "name": "Drill",
+    "scientificName": "Mandrillus leucophaeus",
+    "region": "Cameroon, Nigeria, and Bioko Island",
+    "fact": "A close relative of the mandrill with a glossy black face and a bright pink, mauve, and blue rump.",
+    "wikiTitle": "Drill_(animal)"
+  },
+  {
+    "id": 21,
+    "name": "Barbary Macaque",
+    "scientificName": "Macaca sylvanus",
+    "region": "Atlas Mountains and Gibraltar",
+    "fact": "The only wild monkey population in Europe and the only macaque native outside Asia.",
+    "wikiTitle": "Barbary_macaque"
+  },
+  {
+    "id": 22,
+    "name": "Crab-eating Macaque",
+    "scientificName": "Macaca fascicularis",
+    "region": "Southeast Asia",
+    "fact": "Also called the long-tailed macaque, it uses stone tools to crack open oysters and crabs along coasts.",
+    "wikiTitle": "Crab-eating_macaque"
+  },
+  {
+    "id": 23,
+    "name": "Lion-tailed Macaque",
+    "scientificName": "Macaca silenus",
+    "region": "Western Ghats, India",
+    "fact": "Framed by a dramatic silver-white mane around its dark face and a tufted tail like a lion's.",
+    "wikiTitle": "Lion-tailed_macaque"
+  },
+  {
+    "id": 24,
+    "name": "Celebes Crested Macaque",
+    "scientificName": "Macaca nigra",
+    "region": "Sulawesi, Indonesia",
+    "fact": "Famous for its spiky punk-rock hair crest and the viral 'monkey selfie' photograph.",
+    "wikiTitle": "Celebes_crested_macaque"
+  },
+  {
+    "id": 25,
+    "name": "Bonnet Macaque",
+    "scientificName": "Macaca radiata",
+    "region": "Southern India",
+    "fact": "Named for the whorl of hair on top of its head that radiates outward like a little cap.",
+    "wikiTitle": "Bonnet_macaque"
+  },
+  {
+    "id": 26,
+    "name": "Toque Macaque",
+    "scientificName": "Macaca sinica",
+    "region": "Sri Lanka",
+    "fact": "Endemic to Sri Lanka, it has a swirl of golden-brown hair on its crown resembling a brimless toque hat.",
+    "wikiTitle": "Toque_macaque"
+  },
+  {
+    "id": 27,
+    "name": "Southern Pig-tailed Macaque",
+    "scientificName": "Macaca nemestrina",
+    "region": "Malay Peninsula, Sumatra, and Borneo",
+    "fact": "Has a short, curled tail carried upright like a pig's and is a strong climber of tall rainforest trees.",
+    "wikiTitle": "Southern_pig-tailed_macaque"
+  },
+  {
+    "id": 28,
+    "name": "Stump-tailed Macaque",
+    "scientificName": "Macaca arctoides",
+    "region": "South and Southeast Asia",
+    "fact": "Born with white fur that darkens with age, while its bright red face darkens to brown or black in sunlight.",
+    "wikiTitle": "Stump-tailed_macaque"
+  },
+  {
+    "id": 29,
+    "name": "Tibetan Macaque",
+    "scientificName": "Macaca thibetana",
+    "region": "Eastern and Central China",
+    "fact": "The largest of all macaque species, sporting a thick beard and heavy winter coat.",
+    "wikiTitle": "Tibetan_macaque"
+  },
+  {
+    "id": 30,
+    "name": "Formosan Rock Macaque",
+    "scientificName": "Macaca cyclopis",
+    "region": "Taiwan",
+    "fact": "The only non-human primate native to Taiwan, adept at living on steep rocky cliffs and forests.",
+    "wikiTitle": "Formosan_rock_macaque"
+  },
+  {
+    "id": 31,
+    "name": "Black-and-white Colobus",
+    "scientificName": "Colobus guereza",
+    "region": "Central and Eastern Africa",
+    "fact": "Glides through the canopy with a flowing mantle of long white hair and a bushy white tail.",
+    "wikiTitle": "Mantled_guereza"
+  },
+  {
+    "id": 32,
+    "name": "Angola Colobus",
+    "scientificName": "Colobus angolensis",
+    "region": "Central and East Africa",
+    "fact": "Can form super-troops of over 300 monkeys in the montane forests of Rwanda.",
+    "wikiTitle": "Angola_colobus"
+  },
+  {
+    "id": 33,
+    "name": "Zanzibar Red Colobus",
+    "scientificName": "Piliocolobus kirkii",
+    "region": "Zanzibar, Tanzania",
+    "fact": "Eats charcoal to neutralize toxins found in the unripe mangoes and Indian almond leaves it loves.",
+    "wikiTitle": "Zanzibar_red_colobus"
+  },
+  {
+    "id": 34,
+    "name": "Red-shanked Douc",
+    "scientificName": "Pygathrix nemaeus",
+    "region": "Vietnam, Laos, and Cambodia",
+    "fact": "Often called the 'costumed ape' because its fur looks like maroon stockings, white gloves, and a golden face.",
+    "wikiTitle": "Red-shanked_douc"
+  },
+  {
+    "id": 35,
+    "name": "Black-shanked Douc",
+    "scientificName": "Pygathrix nigripes",
+    "region": "Southern Vietnam and Eastern Cambodia",
+    "fact": "Distinguished by its bluish-gray face, yellow eye rings, and sleek black legs.",
+    "wikiTitle": "Black-shanked_douc"
+  },
+  {
+    "id": 36,
+    "name": "Gray-shanked Douc",
+    "scientificName": "Pygathrix cinerea",
+    "region": "Central Vietnam",
+    "fact": "One of the rarest primates in the world, spending almost its entire life high in the forest canopy.",
+    "wikiTitle": "Gray-shanked_douc"
+  },
+  {
+    "id": 37,
+    "name": "Black-and-white Snub-nosed Monkey",
+    "scientificName": "Rhinopithecus bieti",
+    "region": "Yunnan and Tibet, China",
+    "fact": "Lives at altitudes up to 4,700 meters, the highest elevation of any non-human primate.",
+    "wikiTitle": "Black-and-white_snub-nosed_monkey"
+  },
+  {
+    "id": 38,
+    "name": "Tonkin Snub-nosed Monkey",
+    "scientificName": "Rhinopithecus avunculus",
+    "region": "Northern Vietnam",
+    "fact": "Has pale blue skin around its eyes and a plump pink mouth, living in misty limestone forests.",
+    "wikiTitle": "Tonkin_snub-nosed_monkey"
+  },
+  {
+    "id": 39,
+    "name": "Northern Plains Gray Langur",
+    "scientificName": "Semnopithecus entellus",
+    "region": "India",
+    "fact": "Also known as the Hanuman langur, it is revered in Hindu tradition and leaps effortlessly across rooftops.",
+    "wikiTitle": "Northern_plains_gray_langur"
+  },
+  {
+    "id": 40,
+    "name": "Dusky Leaf Monkey",
+    "scientificName": "Trachypithecus obscurus",
+    "region": "Malay Peninsula, Thailand, and Myanmar",
+    "fact": "Called the spectacled langur for the bright white rings around its eyes; babies are born bright orange!",
+    "wikiTitle": "Dusky_leaf_monkey"
+  },
+  {
+    "id": 41,
+    "name": "Silvery Lutung",
+    "scientificName": "Trachypithecus cristatus",
+    "region": "Borneo, Sumatra, and Malay Peninsula",
+    "fact": "Adults have frosty silver-tipped dark fur, while newborns are bright ginger-orange so adults can spot them easily.",
+    "wikiTitle": "Silvery_lutung"
+  },
+  {
+    "id": 42,
+    "name": "Gee's Golden Langur",
+    "scientificName": "Trachypithecus geei",
+    "region": "Assam, India and Bhutan",
+    "fact": "Its luminous cream-to-golden coat shimmers in the sunlight and changes slightly with the seasons.",
+    "wikiTitle": "Gee%27s_golden_langur"
+  },
+  {
+    "id": 43,
+    "name": "Francois' Langur",
+    "scientificName": "Trachypithecus francoisi",
+    "region": "Southern China and Northern Vietnam",
+    "fact": "Has glossy black fur with crisp white sideburns and sleeps in caves along sheer karst cliffs.",
+    "wikiTitle": "Fran%C3%A7ois%27_langur"
+  },
+  {
+    "id": 44,
+    "name": "Nilgiri Langur",
+    "scientificName": "Semnopithecus johnii",
+    "region": "Western Ghats, India",
+    "fact": "Features a glossy black body crowned by a golden-brown hood of fur.",
+    "wikiTitle": "Nilgiri_langur"
+  },
+  {
+    "id": 45,
+    "name": "Purple-faced Langur",
+    "scientificName": "Semnopithecus vetulus",
+    "region": "Sri Lanka",
+    "fact": "Shy and arboreal, it relies on a specialized multi-chambered stomach to digest tough leaves.",
+    "wikiTitle": "Purple-faced_langur"
+  },
+  {
+    "id": 46,
+    "name": "Javan Lutung",
+    "scientificName": "Trachypithecus auratus",
+    "region": "Java, Bali, and Lombok",
+    "fact": "Occurs in both a glossy black morph and a striking bright orange morph.",
+    "wikiTitle": "East_Javan_langur"
+  },
+  {
+    "id": 47,
+    "name": "Patas Monkey",
+    "scientificName": "Erythrocebus patas",
+    "region": "West and East Africa",
+    "fact": "The fastest primate on Earth, capable of sprinting up to 55 km/h (34 mph) across open savanna.",
+    "wikiTitle": "Patas_monkey"
+  },
+  {
+    "id": 48,
+    "name": "De Brazza's Monkey",
+    "scientificName": "Cercopithecus neglectus",
+    "region": "Central Africa",
+    "fact": "Sports an orange crescent on its forehead and a distinguished white beard, freezing still to hide from predators.",
+    "wikiTitle": "De_Brazza%27s_monkey"
+  },
+  {
+    "id": 49,
+    "name": "Diana Monkey",
+    "scientificName": "Cercopithecus diana",
+    "region": "West Africa",
+    "fact": "Named after the Roman goddess Diana because of the white crescent-shaped browband on its forehead.",
+    "wikiTitle": "Diana_monkey"
+  },
+  {
+    "id": 50,
+    "name": "Mona Monkey",
+    "scientificName": "Cercopithecus mona",
+    "region": "West Africa",
+    "fact": "Stores snacks in stretchy cheek pouches while foraging high in mangrove and rainforest canopies.",
+    "wikiTitle": "Mona_monkey"
+  },
+  {
+    "id": 51,
+    "name": "Blue Monkey",
+    "scientificName": "Cercopithecus mitis",
+    "region": "Central and East Africa",
+    "fact": "Despite its name, its fur is mostly olive-gray with a dark bluish-slate tint on its face.",
+    "wikiTitle": "Blue_monkey"
+  },
+  {
+    "id": 52,
+    "name": "Red-tailed Monkey",
+    "scientificName": "Cercopithecus ascanius",
+    "region": "Central and East Africa",
+    "fact": "Easily spotted by the bright white heart-shaped patch on its nose and its copper-red tail.",
+    "wikiTitle": "Red-tailed_monkey"
+  },
+  {
+    "id": 53,
+    "name": "L'Hoest's Monkey",
+    "scientificName": "Allochrocebus lhoesti",
+    "region": "Upper Eastern Congo Basin",
+    "fact": "Has a dark coat, chestnut saddle, and fluffy white beard; unusually for a guenon, it prefers walking on the ground.",
+    "wikiTitle": "L%27Hoest%27s_monkey"
+  },
+  {
+    "id": 54,
+    "name": "Greater Spot-nosed Monkey",
+    "scientificName": "Cercopithecus nictitans",
+    "region": "West and Central Africa",
+    "fact": "Combines simple alarm calls into two-part 'sentences' to convey different meanings to its group.",
+    "wikiTitle": "Greater_spot-nosed_monkey"
+  },
+  {
+    "id": 55,
+    "name": "Lesser Spot-nosed Monkey",
+    "scientificName": "Cercopithecus petaurista",
+    "region": "West Africa",
+    "fact": "A nimble forest-dweller with a bright white nose spot and long cheek whiskers.",
+    "wikiTitle": "Lesser_spot-nosed_monkey"
+  },
+  {
+    "id": 56,
+    "name": "Wolf's Mona Monkey",
+    "scientificName": "Cercopithecus wolfi",
+    "region": "Democratic Republic of the Congo and Uganda",
+    "fact": "One of the most colorful African monkeys, with rusty-red legs, yellow-trimmed flanks, and tufted ears.",
+    "wikiTitle": "Wolf%27s_mona_monkey"
+  },
+  {
+    "id": 57,
+    "name": "Roloway Monkey",
+    "scientificName": "Cercopithecus roloway",
+    "region": "Ivory Coast and Ghana",
+    "fact": "Recognized by its long, pointed white beard and white diadem across its brow.",
+    "wikiTitle": "Roloway_monkey"
+  },
+  {
+    "id": 58,
+    "name": "Lesula",
+    "scientificName": "Cercopithecus lomamiensis",
+    "region": "Democratic Republic of the Congo",
+    "fact": "Only officially described by scientists in 2012, known for its haunting, human-like pale eyes.",
+    "wikiTitle": "Lesula"
+  },
+  {
+    "id": 59,
+    "name": "Allen's Swamp Monkey",
+    "scientificName": "Allenopithecus nigroviridis",
+    "region": "Congo Basin",
+    "fact": "Has slight webbing between its fingers and toes and dives underwater to escape eagles and other predators.",
+    "wikiTitle": "Allen%27s_swamp_monkey"
+  },
+  {
+    "id": 60,
+    "name": "Southern Talapoin",
+    "scientificName": "Miopithecus talapoin",
+    "region": "Angola and Democratic Republic of the Congo",
+    "fact": "The smallest Old World monkey, weighing around 1 kg and living in large troops near rivers.",
+    "wikiTitle": "Angolan_talapoin"
+  },
+  {
+    "id": 61,
+    "name": "Green Monkey",
+    "scientificName": "Chlorocebus sabaeus",
+    "region": "West Africa (and Caribbean islands)",
+    "fact": "Has golden-green fur and a white browband; introduced populations also thrive on Barbados and Saint Kitts.",
+    "wikiTitle": "Green_monkey"
+  },
+  {
+    "id": 62,
+    "name": "Grivet",
+    "scientificName": "Chlorocebus aethiops",
+    "region": "Ethiopia, Sudan, and Eritrea",
+    "fact": "A close cousin of the vervet with long white cheek whiskers and a black face.",
+    "wikiTitle": "Grivet"
+  },
+  {
+    "id": 63,
+    "name": "Sooty Mangabey",
+    "scientificName": "Cercocebus atys",
+    "region": "West Africa",
+    "fact": "Uses powerful jaws to crack hard palm nuts and communicates with expressive facial signals.",
+    "wikiTitle": "Sooty_mangabey"
+  },
+  {
+    "id": 64,
+    "name": "Collared Mangabey",
+    "scientificName": "Cercocebus torquatus",
+    "region": "West and Central Africa",
+    "fact": "Also called the red-capped mangabey for its bright chestnut crown and crisp white collar.",
+    "wikiTitle": "Collared_mangabey"
+  },
+  {
+    "id": 65,
+    "name": "Black Crested Mangabey",
+    "scientificName": "Lophocebus aterrimus",
+    "region": "Democratic Republic of the Congo and Angola",
+    "fact": "Sports a tall, pointed tuft of hair on its head and uses loud whoop-gobble calls across the canopy.",
+    "wikiTitle": "Black_crested_mangabey"
+  },
+  {
+    "id": 66,
+    "name": "Kipunji",
+    "scientificName": "Rungwecebus kipunji",
+    "region": "Tanzania",
+    "fact": "Discovered in 2003, it makes a distinctive low-pitched 'honk-bark' call and has a tall crest of hair.",
+    "wikiTitle": "Kipunji"
+  },
+  {
+    "id": 67,
+    "name": "Tufted Capuchin",
+    "scientificName": "Sapajus apella",
+    "region": "South America",
+    "fact": "Famous for using heavy rocks as hammers and anvils to crack open hard palm nuts.",
+    "wikiTitle": "Tufted_capuchin"
+  },
+  {
+    "id": 68,
+    "name": "Black-striped Capuchin",
+    "scientificName": "Sapajus libidinosus",
+    "region": "Brazil",
+    "fact": "Wild groups in Brazil have been using stone tools for at least 3,000 years.",
+    "wikiTitle": "Bearded_capuchin"
+  },
+  {
+    "id": 69,
+    "name": "Weeper Capuchin",
+    "scientificName": "Cebus olivaceus",
+    "region": "Northern South America",
+    "fact": "Named for its mournful, crying-like contact calls that keep the troop together in dense forest.",
+    "wikiTitle": "Wedge-capped_capuchin"
+  },
+  {
+    "id": 70,
+    "name": "Black-capped Squirrel Monkey",
+    "scientificName": "Saimiri boliviensis",
+    "region": "Bolivia, Peru, and Brazil",
+    "fact": "Females lead the social hierarchy and often band together to chase away overly pushy males.",
+    "wikiTitle": "Black-capped_squirrel_monkey"
+  },
+  {
+    "id": 71,
+    "name": "Central American Squirrel Monkey",
+    "scientificName": "Saimiri oerstedii",
+    "region": "Costa Rica and Panama",
+    "fact": "Has a bright orange back and white facial mask, darting swiftly through coastal rainforests.",
+    "wikiTitle": "Central_American_squirrel_monkey"
+  },
+  {
+    "id": 72,
+    "name": "Common Marmoset",
+    "scientificName": "Callithrix jacchus",
+    "region": "Northeastern Brazil",
+    "fact": "Features fluffy white ear tufts and gouges tree bark with specialized lower teeth to drink tree gum.",
+    "wikiTitle": "Common_marmoset"
+  },
+  {
+    "id": 73,
+    "name": "Black-tufted Marmoset",
+    "scientificName": "Callithrix penicillata",
+    "region": "Central Brazil",
+    "fact": "Recognized by the black pencil-like tufts of hair framing its ears and a white spot on its forehead.",
+    "wikiTitle": "Black-tufted_marmoset"
+  },
+  {
+    "id": 74,
+    "name": "Silvery Marmoset",
+    "scientificName": "Mico argentatus",
+    "region": "Eastern Amazon, Brazil",
+    "fact": "Has sleek silvery-white fur, bare pink ears, and a contrasting dark tail.",
+    "wikiTitle": "Silvery_marmoset"
+  },
+  {
+    "id": 75,
+    "name": "Cotton-top Tamarin",
+    "scientificName": "Saguinus oedipus",
+    "region": "Northwestern Colombia",
+    "fact": "Crowned with a dramatic crest of long white hair flowing back over its shoulders like a punk mohawk.",
+    "wikiTitle": "Cotton-top_tamarin"
+  },
+  {
+    "id": 76,
+    "name": "Golden-headed Lion Tamarin",
+    "scientificName": "Leontopithecus chrysomelas",
+    "region": "Bahia, Brazil",
+    "fact": "Mostly glossy black with a brilliant golden mane, forearms, and tail stripe.",
+    "wikiTitle": "Golden-headed_lion_tamarin"
+  },
+  {
+    "id": 77,
+    "name": "Black Lion Tamarin",
+    "scientificName": "Leontopithecus chrysopygus",
+    "region": "São Paulo, Brazil",
+    "fact": "Once thought extinct for 65 years until it was rediscovered in 1970.",
+    "wikiTitle": "Black_lion_tamarin"
+  },
+  {
+    "id": 78,
+    "name": "Geoffroy's Tamarin",
+    "scientificName": "Saguinus geoffroyi",
+    "region": "Panama and Colombia",
+    "fact": "The smallest monkey in Central America, with a striking white triangle on its forehead and reddish nape.",
+    "wikiTitle": "Geoffroy%27s_tamarin"
+  },
+  {
+    "id": 79,
+    "name": "Pied Tamarin",
+    "scientificName": "Saguinus bicolor",
+    "region": "Amazonas, Brazil",
+    "fact": "Has a hairless dark face, large ears, and a white front half that contrasts with a brown lower body.",
+    "wikiTitle": "Pied_tamarin"
+  },
+  {
+    "id": 80,
+    "name": "Red-handed Tamarin",
+    "scientificName": "Saguinus midas",
+    "region": "Guianas and Northern Brazil",
+    "fact": "Also called the Midas tamarin because its golden-orange hands and feet look as if dipped in gold.",
+    "wikiTitle": "Red-handed_tamarin"
+  },
+  {
+    "id": 81,
+    "name": "Goeldi's Marmoset",
+    "scientificName": "Callimico goeldii",
+    "region": "Upper Amazon Basin",
+    "fact": "A velvety black monkey that can leap up to 4 meters horizontally without losing height.",
+    "wikiTitle": "Goeldi%27s_marmoset"
+  },
+  {
+    "id": 82,
+    "name": "Geoffroy's Spider Monkey",
+    "scientificName": "Ateles geoffroyi",
+    "region": "Central America",
+    "fact": "Its prehensile tail acts like a fifth hand, complete with a hairless grip pad on the underside.",
+    "wikiTitle": "Geoffroy%27s_spider_monkey"
+  },
+  {
+    "id": 83,
+    "name": "Red-faced Spider Monkey",
+    "scientificName": "Ateles paniscus",
+    "region": "Northern South America",
+    "fact": "Has jet-black fur, a bright red face, and extraordinarily long limbs for swinging through tall trees.",
+    "wikiTitle": "Red-faced_spider_monkey"
+  },
+  {
+    "id": 84,
+    "name": "Brown Spider Monkey",
+    "scientificName": "Ateles hybridus",
+    "region": "Colombia and Venezuela",
+    "fact": "Often has pale blue eyes and a white triangular patch on its forehead.",
+    "wikiTitle": "Brown_spider_monkey"
+  },
+  {
+    "id": 85,
+    "name": "Common Woolly Monkey",
+    "scientificName": "Lagothrix lagothricha",
+    "region": "Amazon Basin",
+    "fact": "Named for its dense, plush wool-like coat and strong prehensile tail used to hang while eating fruit.",
+    "wikiTitle": "Brown_woolly_monkey"
+  },
+  {
+    "id": 86,
+    "name": "Yellow-tailed Woolly Monkey",
+    "scientificName": "Lagothrix flavicauda",
+    "region": "Peruvian Andes",
+    "fact": "Lives in misty Andean cloud forests and has a bright yellow stripe along the underside of its tail.",
+    "wikiTitle": "Yellow-tailed_woolly_monkey"
+  },
+  {
+    "id": 87,
+    "name": "Northern Muriqui",
+    "scientificName": "Brachyteles hypoxanthus",
+    "region": "Atlantic Forest, Brazil",
+    "fact": "Known as the 'hippie monkey' because it lives in remarkably peaceful, egalitarian groups with frequent hugs.",
+    "wikiTitle": "Northern_muriqui"
+  },
+  {
+    "id": 88,
+    "name": "Black Howler Monkey",
+    "scientificName": "Alouatta caraya",
+    "region": "Argentina, Paraguay, Bolivia, and Brazil",
+    "fact": "Adult males are jet black while females and young are golden-blonde.",
+    "wikiTitle": "Black_howler"
+  },
+  {
+    "id": 89,
+    "name": "Venezuelan Red Howler",
+    "scientificName": "Alouatta seniculus",
+    "region": "Northern South America",
+    "fact": "Has a rich copper-red coat and uses dawn choruses to stake out territory without fighting.",
+    "wikiTitle": "Venezuelan_red_howler"
+  },
+  {
+    "id": 90,
+    "name": "Guatemalan Black Howler",
+    "scientificName": "Alouatta pigra",
+    "region": "Belize, Guatemala, and Southern Mexico",
+    "fact": "One of the largest New World monkeys, spending up to 70% of its day resting to digest leaves.",
+    "wikiTitle": "Yucat%C3%A1n_black_howler"
+  },
+  {
+    "id": 91,
+    "name": "White-faced Saki",
+    "scientificName": "Pithecia pithecia",
+    "region": "Northern South America",
+    "fact": "Males have jet-black fur with a stark white face mask, earning them the nickname 'flying monkeys' for their huge leaps.",
+    "wikiTitle": "White-faced_saki"
+  },
+  {
+    "id": 92,
+    "name": "Monk Saki",
+    "scientificName": "Pithecia monachus",
+    "region": "Western Amazon Basin",
+    "fact": "Its thick, shaggy hood of hair around the head and neck resembles a medieval monk's cowl.",
+    "wikiTitle": "Monk_saki"
+  },
+  {
+    "id": 93,
+    "name": "Red-backed Bearded Saki",
+    "scientificName": "Chiropotes chiropotes",
+    "region": "Northern South America",
+    "fact": "Has a bulbous two-lobed hairstyle and a thick black beard, specializing in cracking hard unripe seeds.",
+    "wikiTitle": "Red-backed_bearded_saki"
+  },
+  {
+    "id": 94,
+    "name": "Black-headed Uakari",
+    "scientificName": "Cacajao melanocephalus",
+    "region": "Amazon Basin",
+    "fact": "Unlike most New World monkeys, uakaris have short, stubby tails that they wag when excited.",
+    "wikiTitle": "Black-headed_uakari"
+  },
+  {
+    "id": 95,
+    "name": "Coppery Titi",
+    "scientificName": "Plecturocebus cupreus",
+    "region": "Amazon Basin",
+    "fact": "Forms lifelong monogamous pairs that sit side-by-side with their tails affectionately intertwined.",
+    "wikiTitle": "Coppery_titi"
+  },
+  {
+    "id": 96,
+    "name": "Red-bellied Titi",
+    "scientificName": "Plecturocebus moloch",
+    "region": "Brazil",
+    "fact": "Fathers do most of the infant carrying, handing the baby to the mother mainly for nursing.",
+    "wikiTitle": "Red-bellied_titi"
+  },
+  {
+    "id": 97,
+    "name": "Yellow-handed Titi",
+    "scientificName": "Cheracebus lucifer",
+    "region": "Western Amazon Basin",
+    "fact": "Pairs sing complex morning duets together to announce their territory.",
+    "wikiTitle": "Lucifer_titi"
+  },
+  {
+    "id": 98,
+    "name": "Azara's Night Monkey",
+    "scientificName": "Aotus azarae",
+    "region": "Argentina, Bolivia, Paraguay, and Brazil",
+    "fact": "One of the few nocturnal monkeys, with huge brown eyes adapted for seeing in moonlight.",
+    "wikiTitle": "Azara%27s_night_monkey"
+  },
+  {
+    "id": 99,
+    "name": "Gray-bellied Night Monkey",
+    "scientificName": "Aotus lemurinus",
+    "region": "Colombia, Ecuador, and Venezuela",
+    "fact": "Also called an owl monkey, it leaps silently through cloud forest branches at night.",
+    "wikiTitle": "Gray-bellied_night_monkey"
+  },
+  {
+    "id": 100,
+    "name": "Three-striped Night Monkey",
+    "scientificName": "Aotus trivirgatus",
+    "region": "Venezuela and Northern Brazil",
+    "fact": "Named for the three bold dark stripes running down its forehead and cheeks.",
+    "wikiTitle": "Three-striped_night_monkey"
+  }
+]
